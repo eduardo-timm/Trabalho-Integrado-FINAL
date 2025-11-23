@@ -1,0 +1,15 @@
+body {
+	background-color: #171717;
+}
+
+@media (max-width: 640px) {
+	
+	nav h1 {
+		font-size: 1rem;
+	}
+
+	input,
+	button {
+		font-size: 0.95rem;
+	}
+}

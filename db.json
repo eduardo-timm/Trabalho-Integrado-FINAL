@@ -1,0 +1,52 @@
+{
+  "veiculos": [
+    {
+      "id": "e367",
+      "modelo": "ford",
+      "placa": "qim-8d91",
+      "usuario": "user"
+    },
+    {
+      "id": "6145",
+      "modelo": "Fiat TORO",
+      "placa": "ADV-8D21",
+      "usuario": "user"
+    },
+    {
+      "id": "1237",
+      "modelo": "Porsche",
+      "placa": "ADN-2352",
+      "usuario": "user"
+    }
+  ],
+  "relatorios": [
+    {
+      "id": "2260",
+      "veiculoId": "e367",
+      "data": "2025-11-21",
+      "km": "90000",
+      "notas": "troca de oleo e filtros"
+    },
+    {
+      "id": "c034",
+      "veiculoId": "6145",
+      "data": "2025-11-05",
+      "km": "50000",
+      "notas": "Troca de Oleos e Reparo no Motor"
+    },
+    {
+      "id": "46b0",
+      "veiculoId": "1237",
+      "data": "2222-05-02",
+      "km": "15000",
+      "notas": "Mudança de cor"
+    }
+  ],
+  "mecanicas": [
+    {
+      "id": "ca50",
+      "nome": "flake performance",
+      "endereco": "general osorio 1068"
+    }
+  ]
+}
